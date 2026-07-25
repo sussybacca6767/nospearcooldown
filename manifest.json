@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "No-Cooldown Spear Pack",
+    "description": "Removes attack and lunge cooldowns for spears in version 1.21.133",
+    "uuid": "b2938471-482a-41f9-8812-73a45c92d111",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 133]
+  },
+  "modules": [
+    {
+      "description": "Behavior Module",
+      "type": "data",
+      "uuid": "c3949582-593b-52g0-9923-84b56d03e222",
+      "version": [1, 0, 0]
+    }
+  ]
+}
